@@ -1,0 +1,28 @@
+# Python / uv
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Testing & caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local SQLite / data exports
+*.db
+*.db-wal
+*.db-shm
+dataset_*/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

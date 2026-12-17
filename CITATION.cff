@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use cipm-cli in your research, please cite it using the metadata below."
+type: software
+title: "cipm-cli: Agent-First JSON CLI and Reproducible ETL Pipeline for Spanish CIPM Pharmaceutical Pricing and Reimbursement Agreements"
+abstract: >-
+  cipm-cli is an open-source, agent-first JSON command-line interface and
+  reproducible Extract-Transform-Load (ETL) pipeline for the official pricing
+  and reimbursement agreements published by Spain's Comisión Interministerial de
+  Precios de los Medicamentos (CIPM), Ministry of Health. It parses Legacy
+  (Era 1) and Modern (Era 2) PDF templates into a normalized SQLite + FTS5
+  database with cryptographic SHA-256 provenance, automated TOC-vs-body
+  completeness auditing, WHO ATC Level 1–5 decomposition, optional AEMPS CIMA
+  REST API enrichment, and tidy CSV/Parquet exports for health economics
+  research.
+version: "0.1.0"
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/chrglez/cipm-cli"
+url: "https://github.com/chrglez/cipm-cli"
+authors:
+  - name: "cipm-cli contributors"
+keywords:
+  - CIPM
+  - Spain
+  - pharmaceutical pricing
+  - reimbursement
+  - health economics
+  - health technology assessment
+  - AEMPS CIMA
+  - Gaceta Sanitaria
+  - reproducible research
+  - ETL
+  - CLI
+references:
+  - type: legislation
+    title: >-
+      Real Decreto Legislativo 1/2015, de 24 de julio, por el que se aprueba el
+      texto refundido de la Ley de garantías y uso racional de los medicamentos
+      y productos sanitarios
+    url: "https://www.boe.es/eli/es/rdlg/2015/07/24/1/con"
+  - type: dataset
+    title: "Acuerdos y notas informativas de la Comisión Interministerial de Precios de los Medicamentos (CIPM)"
+    url: "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/home.htm"
