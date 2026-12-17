@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Observatorio CIPM — Explorador Abierto de Acuerdos de Financiación y Precio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-row">
+        <div>
+          <h1 class="brand-title">
+            Observatorio CIPM
+            <span class="brand-pill">Datos Abiertos · Economía de la Salud</span>
+          </h1>
+          <p class="brand-sub">
+            Explorador interactivo y dataset reproducible de los acuerdos de financiación y precio de medicamentos de la Comisión Interministerial de Precios de los Medicamentos (Ministerio de Sanidad), generado con <code>cipm-cli</code>.
+          </p>
+        </div>
+        <div class="top-actions">
+          <a class="btn-outline-light" href="https://github.com/chrglez/cipm-cli" target="_blank" rel="noopener">
+            GitHub · cipm-cli
+          </a>
+          <a class="btn-outline-light" href="https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/home.htm" target="_blank" rel="noopener">
+            Fuente oficial (Sanidad)
+          </a>
+        </div>
+      </div>
+
+      <nav class="tabs" role="tablist">
+        <button class="tab-btn active" data-tab="explorer" role="tab">Explorador de acuerdos</button>
+        <button class="tab-btn" data-tab="longitudinal" role="tab">Trayectoria longitudinal</button>
+        <button class="tab-btn" data-tab="stats" role="tab">Estadísticas y gráficos</button>
+        <button class="tab-btn" data-tab="data" role="tab">Datos abiertos, R y auditoría</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="notice-banner" id="notice-banner">
+      <strong>Aviso regulatorio:</strong>
+      <span id="notice-text">Cargando aviso regulatorio...</span>
+    </div>
+
+    <section class="kpi-grid" id="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">Sesiones CIPM</div>
+        <div class="kpi-value" id="kpi-sessions">—</div>
+        <div class="kpi-meta" id="kpi-dates">Cargando rango temporal...</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Expedientes evaluados</div>
+        <div class="kpi-value" id="kpi-expedientes">—</div>
+        <div class="kpi-meta" id="kpi-presentations">— presentaciones (CN)</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Tasa de aceptación</div>
+        <div class="kpi-value" id="kpi-acceptance">—</div>
+        <div class="kpi-meta" id="kpi-acc-den">— aceptados · — denegados</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Auditoría de extracción</div>
+        <div class="kpi-value" id="kpi-audit">—</div>
+        <div class="kpi-meta">Concordancia vs. índice PDF (TOC)</div>
+      </div>
+    </section>
+
+    <!-- TAB 1: EXPLORER -->
+    <section class="tab-panel active" id="tab-explorer">
+      <div class="card">
+        <div class="filters-grid">
+          <div class="search-wrap">
+            <input type="search" id="f-query" class="input" placeholder="Buscar medicamento, principio activo, laboratorio, CN (6 dígitos) o ATC..." />
+          </div>
+          <select id="f-decision" class="select">
+            <option value="">Decisión (todas)</option>
+            <option value="accepted">Aceptado / Financiado</option>
+            <option value="denied">Denegado</option>
+          </select>
+          <select id="f-category" class="select">
+            <option value="">Categoría (todas)</option>
+            <option value="new_medicine">Nuevo medicamento</option>
+            <option value="new_indication">Nueva indicación</option>
+            <option value="offer_alteration">Alteración oferta</option>
+            <option value="allegations">Alegaciones</option>
+          </select>
+          <select id="f-atc1" class="select">
+            <option value="">Grupo ATC-1 (todos)</option>
+          </select>
+          <select id="f-criteria" class="select">
+            <option value="">Criterio legal (todos)</option>
+          </select>
+          <select id="f-session" class="select">
+            <option value="">Sesión (todas)</option>
+          </select>
+        </div>
+
+        <div class="toolbar">
+          <div id="results-summary">Cargando expedientes...</div>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+            <button class="btn" id="btn-reset">Limpiar filtros</button>
+            <button class="btn btn-primary" id="btn-export-filtered">Descargar vista filtrada (CSV)</button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Sesión</th>
+                <th>Medicamento / Principio activo</th>
+                <th>ATC</th>
+                <th>Decisión</th>
+                <th>Categoría</th>
+                <th>PVL (€)</th>
+                <th>Criterios</th>
+              </tr>
+            </thead>
+            <tbody id="explorer-tbody">
+              <tr><td colspan="7" style="text-align:center; padding:2rem; color:#64748b;">Cargando datos...</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="pagination">
+          <div id="page-info">—</div>
+          <div style="display:flex; gap:0.4rem;">
+            <button class="btn" id="btn-prev">← Anterior</button>
+            <button class="btn" id="btn-next">Siguiente →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: LONGITUDINAL -->
+    <section class="tab-panel" id="tab-longitudinal">
+      <div class="card">
+        <h2>Trayectoria longitudinal de medicamentos entre sesiones</h2>
+        <p style="margin:0 0 0.8rem; font-size:0.88rem; color:var(--text-muted);">
+          Introduce el nombre comercial, principio activo o Código Nacional (CN) para rastrear su recorrido histórico en la CIPM (p. ej., acuerdos denegatorios seguidos de alegaciones y posterior financiación).
+        </p>
+        <div style="display:flex; gap:0.6rem; max-width:560px;">
+          <input type="search" id="long-query" class="input" placeholder="Ej.: Opdivo, Keytruda, nivolumab, 706934..." />
+          <button class="btn btn-primary" id="btn-long-search">Buscar</button>
+        </div>
+        <div style="margin-top:0.75rem; font-size:0.8rem; color:var(--text-subtle);">
+          Ejemplos con múltiples sesiones en este dataset (punto verde = cambio de decisión):
+        </div>
+        <div class="chips" id="long-chips"></div>
+        <div id="long-results"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: STATS -->
+    <section class="tab-panel" id="tab-stats">
+      <div class="charts-grid">
+        <div class="card">
+          <h3>Decisiones por grupo terapéutico (ATC Nivel 1)</h3>
+          <div class="chart-box"><canvas id="chart-atc1"></canvas></div>
+        </div>
+        <div class="card">
+          <h3>Criterios legales aplicados (Art. 92.1 a–f y Art. 96.2)</h3>
+          <div class="chart-box"><canvas id="chart-criteria"></canvas></div>
+        </div>
+        <div class="card">
+          <h3>Evolución por sesión CIPM</h3>
+          <div class="chart-box"><canvas id="chart-sessions"></canvas></div>
+        </div>
+        <div class="card">
+          <h3>Distribución por categoría regulatoria</h3>
+          <div class="chart-box"><canvas id="chart-category"></canvas></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Referencia legal: criterios del RDL 1/2015</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Código</th>
+                <th>Artículo</th>
+                <th>Resumen</th>
+                <th>Definición legal</th>
+              </tr>
+            </thead>
+            <tbody id="criteria-defs-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: OPEN DATA & AUDIT -->
+    <section class="tab-panel" id="tab-data">
+      <div class="card">
+        <h2>Descarga directa de tablas relacionales (CSV)</h2>
+        <p style="margin:0 0 0.9rem; font-size:0.88rem; color:var(--text-muted);">
+          Tablas normalizadas listas para análisis econométrico o bibliométrico en R, Stata, Python o Excel. Los códigos ATC están desglosados (niveles 1–5) y los criterios legales se ofrecen en formato <em>tidy</em> (una fila por criterio).
+        </p>
+        <div class="downloads-grid" id="downloads-grid"></div>
+      </div>
+
+      <div class="charts-grid">
+        <div class="card">
+          <h3>Carga directa en R (tidyverse)</h3>
+          <pre class="code-block">library(tidyverse)
+
+base_url &lt;- "https://chrglez.github.io/cipm-cli/data/csv/"
+expedientes &lt;- read_csv(paste0(base_url, "expedientes.csv"))
+criterios   &lt;- read_csv(paste0(base_url, "expediente_criteria.csv"))
+
+# Tasa de aceptación por grupo terapéutico ATC-1
+expedientes |&gt;
+  filter(!is.na(atc_level1)) |&gt;
+  count(atc_level1, decision) |&gt;
+  pivot_wider(names_from = decision, values_from = n, values_fill = 0) |&gt;
+  mutate(tasa_aceptacion = accepted / (accepted + denied)) |&gt;
+  arrange(desc(accepted + denied))</pre>
+        </div>
+
+        <div class="card">
+          <h3>Uso en CLI / Agentes de IA y citación</h3>
+          <pre class="code-block"># Herramienta CLI JSON-first (Python 3.12+ / uv)
+git clone https://github.com/chrglez/cipm-cli &amp;&amp; cd cipm-cli
+uv run cipm sync --limit 15
+uv run cipm search --atc-level1 L --decision denied --with-cima
+uv run cipm export --format parquet --out ./dataset_cipm</pre>
+          <p style="margin:0.85rem 0 0; font-size:0.84rem; color:var(--text-muted);">
+            Metadatos de citación disponibles en <a href="https://github.com/chrglez/cipm-cli/blob/main/CITATION.cff" target="_blank" rel="noopener"><code>CITATION.cff</code></a> y especificación para agentes de IA en <a href="https://github.com/chrglez/cipm-cli/blob/main/SKILL.md" target="_blank" rel="noopener"><code>SKILL.md</code></a>.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Auditoría de integridad por sesión (<code>parsing_audit</code>)</h2>
+        <p style="margin:0 0 0.85rem; font-size:0.86rem; color:var(--text-muted);">
+          Cada PDF se valida cruzando los ítems enumerados en su índice (<code>Contenido</code>) frente a los expedientes extraídos del cuerpo del documento, conservando su huella criptográfica SHA-256.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Sesión</th>
+                <th>Fecha</th>
+                <th>Plantilla</th>
+                <th>Índice (TOC)</th>
+                <th>Extraídos</th>
+                <th>Tasa</th>
+                <th>SHA-256</th>
+                <th>Fuente oficial</th>
+              </tr>
+            </thead>
+            <tbody id="audit-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- DETAIL MODAL -->
+  <div class="modal-backdrop" id="detail-modal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <div>
+          <div id="modal-badges" style="margin-bottom:0.35rem;"></div>
+          <h3 id="modal-title" style="margin:0; font-size:1.2rem;">—</h3>
+          <div id="modal-subtitle" style="font-size:0.85rem; color:#cbd5e1; margin-top:0.2rem;">—</div>
+        </div>
+        <button class="modal-close" id="modal-close" aria-label="Cerrar">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <footer>
+    Generado automáticamente con <a href="https://github.com/chrglez/cipm-cli" target="_blank" rel="noopener"><strong>cipm-cli</strong></a> · Proyecto independiente y de código abierto (MIT), sin vinculación con el Ministerio de Sanidad · <span id="footer-meta"></span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

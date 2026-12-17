@@ -1,0 +1,1378 @@
+id,expediente_id,session_number,criterion_code,source
+1,1,275,e,presentation
+2,1,275,e,expediente
+3,2,275,c,presentation
+4,2,275,a,presentation
+5,2,275,a,expediente
+6,2,275,c,expediente
+7,3,275,c,presentation
+8,3,275,a,presentation
+9,3,275,a,expediente
+10,3,275,c,expediente
+11,4,275,d,presentation
+12,4,275,e,presentation
+13,4,275,d,expediente
+14,4,275,e,expediente
+15,5,275,c,presentation
+16,5,275,a,presentation
+17,5,275,a,expediente
+18,5,275,c,expediente
+19,6,275,c,presentation
+20,6,275,a,presentation
+21,6,275,a,expediente
+22,6,275,c,expediente
+23,7,275,c,presentation
+24,7,275,a,presentation
+25,7,275,a,expediente
+26,7,275,c,expediente
+27,8,275,Art. 96.2,presentation
+28,8,275,Art. 96.2,expediente
+29,9,275,Art. 96.2,presentation
+30,9,275,Art. 96.2,expediente
+31,10,275,Art. 96.2,presentation
+32,10,275,Art. 96.2,expediente
+33,11,275,Art. 96.2,presentation
+34,11,275,Art. 96.2,expediente
+35,12,275,Art. 96.2,presentation
+36,12,275,Art. 96.2,expediente
+37,13,275,Art. 96.2,presentation
+38,13,275,Art. 96.2,expediente
+39,14,275,Art. 96.2,presentation
+40,14,275,Art. 96.2,expediente
+41,15,275,Art. 96.2,presentation
+42,15,275,Art. 96.2,expediente
+43,16,275,e,presentation
+44,16,275,e,expediente
+45,17,275,Art. 96.2,presentation
+46,17,275,Art. 96.2,expediente
+47,18,275,e,presentation
+48,18,275,e,expediente
+49,19,275,Art. 96.2,presentation
+50,19,275,Art. 96.2,expediente
+51,20,275,Art. 96.2,presentation
+52,20,275,Art. 96.2,expediente
+53,21,275,Art. 96.2,presentation
+54,21,275,Art. 96.2,expediente
+55,22,275,Art. 96.2,presentation
+56,22,275,Art. 96.2,expediente
+57,23,275,Art. 96.2,presentation
+58,23,275,Art. 96.2,expediente
+59,24,275,Art. 96.2,presentation
+60,24,275,Art. 96.2,expediente
+61,25,275,c,presentation
+62,25,275,a,presentation
+63,25,275,a,expediente
+64,25,275,c,expediente
+65,26,275,Art. 96.2,presentation
+66,26,275,Art. 96.2,expediente
+67,27,275,c,presentation
+68,27,275,a,presentation
+69,27,275,a,expediente
+70,27,275,c,expediente
+71,28,275,d,presentation
+72,28,275,e,presentation
+73,28,275,d,expediente
+74,28,275,e,expediente
+75,29,275,d,presentation
+76,29,275,e,presentation
+77,29,275,d,expediente
+78,29,275,e,expediente
+79,30,275,d,presentation
+80,30,275,d,expediente
+81,31,275,d,presentation
+82,31,275,d,expediente
+83,32,275,d,presentation
+84,32,275,d,expediente
+85,34,275,d,presentation
+86,34,275,d,expediente
+87,35,275,c,presentation
+88,35,275,d,presentation
+89,35,275,c,expediente
+90,35,275,d,expediente
+91,37,274,c,presentation
+92,37,274,a,presentation
+93,37,274,a,expediente
+94,37,274,c,expediente
+95,38,274,e,presentation
+96,38,274,e,expediente
+97,39,274,e,presentation
+98,39,274,e,expediente
+99,40,274,e,presentation
+100,40,274,e,expediente
+101,41,274,c,presentation
+102,41,274,a,presentation
+103,41,274,a,expediente
+104,41,274,c,expediente
+105,42,274,c,presentation
+106,42,274,a,presentation
+107,42,274,a,expediente
+108,42,274,c,expediente
+109,43,274,c,presentation
+110,43,274,a,presentation
+111,43,274,a,expediente
+112,43,274,c,expediente
+113,44,274,c,presentation
+114,44,274,a,presentation
+115,44,274,a,expediente
+116,44,274,c,expediente
+117,45,274,e,presentation
+118,45,274,e,expediente
+119,46,274,Art. 96.2,presentation
+120,46,274,Art. 96.2,expediente
+121,47,274,Art. 96.2,presentation
+122,47,274,Art. 96.2,expediente
+123,48,274,Art. 96.2,presentation
+124,48,274,Art. 96.2,expediente
+125,49,274,Art. 96.2,presentation
+126,49,274,Art. 96.2,expediente
+127,50,274,Art. 96.2,presentation
+128,50,274,Art. 96.2,expediente
+129,51,274,Art. 96.2,presentation
+130,51,274,Art. 96.2,expediente
+131,52,274,Art. 96.2,presentation
+132,52,274,Art. 96.2,expediente
+133,53,274,e,presentation
+134,53,274,e,expediente
+135,54,274,Art. 96.2,presentation
+136,54,274,Art. 96.2,expediente
+137,55,274,Art. 96.2,presentation
+138,55,274,Art. 96.2,expediente
+139,56,274,c,presentation
+140,56,274,a,presentation
+141,56,274,a,expediente
+142,56,274,c,expediente
+143,57,274,c,presentation
+144,57,274,a,presentation
+145,57,274,a,expediente
+146,57,274,c,expediente
+147,59,274,c,presentation
+148,59,274,a,presentation
+149,59,274,a,expediente
+150,59,274,c,expediente
+151,60,274,c,presentation
+152,60,274,a,presentation
+153,60,274,a,expediente
+154,60,274,c,expediente
+155,61,274,c,presentation
+156,61,274,a,presentation
+157,61,274,a,expediente
+158,61,274,c,expediente
+159,62,274,d,presentation
+160,62,274,d,expediente
+161,63,274,d,presentation
+162,63,274,d,expediente
+163,64,274,d,presentation
+164,64,274,d,expediente
+165,65,274,d,presentation
+166,65,274,d,expediente
+167,66,274,d,presentation
+168,66,274,d,expediente
+169,67,274,d,presentation
+170,67,274,d,expediente
+171,69,274,d,presentation
+172,69,274,e,presentation
+173,69,274,d,expediente
+174,69,274,e,expediente
+175,70,274,d,presentation
+176,70,274,d,expediente
+177,71,274,d,presentation
+178,71,274,d,expediente
+179,73,272,c,presentation
+180,73,272,a,presentation
+181,73,272,a,expediente
+182,73,272,c,expediente
+183,74,272,e,presentation
+184,74,272,e,expediente
+185,75,272,e,presentation
+186,75,272,e,expediente
+187,76,272,c,presentation
+188,76,272,a,presentation
+189,76,272,a,expediente
+190,76,272,c,expediente
+191,77,272,c,presentation
+192,77,272,a,presentation
+193,77,272,a,expediente
+194,77,272,c,expediente
+195,78,272,c,presentation
+196,78,272,a,presentation
+197,78,272,a,expediente
+198,78,272,c,expediente
+199,79,272,c,presentation
+200,79,272,a,presentation
+201,79,272,a,expediente
+202,79,272,c,expediente
+203,80,272,c,presentation
+204,80,272,a,presentation
+205,80,272,a,expediente
+206,80,272,c,expediente
+207,81,272,c,presentation
+208,81,272,a,presentation
+209,81,272,a,expediente
+210,81,272,c,expediente
+211,82,272,c,presentation
+212,82,272,a,presentation
+213,82,272,a,expediente
+214,82,272,c,expediente
+215,83,272,c,presentation
+216,83,272,a,presentation
+217,83,272,a,expediente
+218,83,272,c,expediente
+219,84,272,c,presentation
+220,84,272,a,presentation
+221,84,272,a,expediente
+222,84,272,c,expediente
+223,85,272,Art. 96.2,presentation
+224,85,272,Art. 96.2,expediente
+225,86,272,e,presentation
+226,86,272,e,expediente
+227,87,272,e,presentation
+228,87,272,e,expediente
+229,88,272,e,presentation
+230,88,272,e,expediente
+231,89,272,Art. 96.2,presentation
+232,89,272,Art. 96.2,expediente
+233,90,272,Art. 96.2,presentation
+234,90,272,Art. 96.2,expediente
+235,91,272,Art. 96.2,presentation
+236,91,272,Art. 96.2,expediente
+237,92,272,e,presentation
+238,92,272,e,expediente
+239,93,272,Art. 96.2,presentation
+240,93,272,Art. 96.2,expediente
+241,94,272,c,presentation
+242,94,272,a,presentation
+243,94,272,a,expediente
+244,94,272,c,expediente
+245,95,272,c,presentation
+246,95,272,a,presentation
+247,95,272,a,expediente
+248,95,272,c,expediente
+249,96,272,c,presentation
+250,96,272,a,presentation
+251,96,272,a,expediente
+252,96,272,c,expediente
+253,97,272,d,presentation
+254,97,272,d,expediente
+255,98,272,d,presentation
+256,98,272,d,expediente
+257,99,272,d,presentation
+258,99,272,d,expediente
+259,100,272,d,presentation
+260,100,272,d,expediente
+261,101,272,c,presentation
+262,101,272,d,presentation
+263,101,272,c,expediente
+264,101,272,d,expediente
+265,102,272,d,presentation
+266,102,272,d,expediente
+267,103,272,d,presentation
+268,103,272,d,expediente
+269,104,272,d,presentation
+270,104,272,d,expediente
+271,105,272,d,presentation
+272,105,272,d,expediente
+273,106,272,d,presentation
+274,106,272,d,expediente
+275,107,272,d,presentation
+276,107,272,e,presentation
+277,107,272,d,expediente
+278,107,272,e,expediente
+279,108,272,d,presentation
+280,108,272,d,expediente
+281,109,272,d,presentation
+282,109,272,d,expediente
+283,111,272,c,presentation
+284,111,272,Art. 98,presentation
+285,111,272,Art. 98,expediente
+286,111,272,c,expediente
+287,112,272,d,presentation
+288,112,272,d,expediente
+289,113,272,d,presentation
+290,113,272,d,expediente
+291,114,272,d,presentation
+292,114,272,d,expediente
+293,115,272,d,presentation
+294,115,272,d,expediente
+295,116,271,e,presentation
+296,116,271,e,expediente
+297,117,271,c,presentation
+298,117,271,a,presentation
+299,117,271,a,expediente
+300,117,271,c,expediente
+301,118,271,c,presentation
+302,118,271,a,presentation
+303,118,271,a,expediente
+304,118,271,c,expediente
+305,119,271,d,presentation
+306,119,271,e,presentation
+307,119,271,d,expediente
+308,119,271,e,expediente
+309,120,271,c,presentation
+310,120,271,a,presentation
+311,120,271,a,expediente
+312,120,271,c,expediente
+313,121,271,c,presentation
+314,121,271,a,presentation
+315,121,271,a,expediente
+316,121,271,c,expediente
+317,122,271,c,presentation
+318,122,271,a,presentation
+319,122,271,a,expediente
+320,122,271,c,expediente
+321,123,271,c,presentation
+322,123,271,a,presentation
+323,123,271,a,expediente
+324,123,271,c,expediente
+325,124,271,c,presentation
+326,124,271,a,presentation
+327,124,271,a,expediente
+328,124,271,c,expediente
+329,125,271,Art. 96.2,presentation
+330,125,271,Art. 96.2,expediente
+331,126,271,Art. 96.2,presentation
+332,126,271,Art. 96.2,expediente
+333,127,271,Art. 96.2,presentation
+334,127,271,Art. 96.2,expediente
+335,128,271,e,presentation
+336,128,271,e,expediente
+337,129,271,Art. 96.2,presentation
+338,129,271,Art. 96.2,expediente
+339,130,271,Art. 96.2,presentation
+340,130,271,Art. 96.2,expediente
+341,131,271,Art. 96.2,presentation
+342,131,271,Art. 96.2,expediente
+343,132,271,Art. 96.2,presentation
+344,132,271,Art. 96.2,expediente
+345,133,271,Art. 96.2,presentation
+346,133,271,Art. 96.2,expediente
+347,134,271,Art. 96.2,presentation
+348,134,271,Art. 96.2,expediente
+349,135,271,c,presentation
+350,135,271,a,presentation
+351,135,271,a,expediente
+352,135,271,c,expediente
+353,136,271,c,presentation
+354,136,271,a,presentation
+355,136,271,a,expediente
+356,136,271,c,expediente
+357,137,271,d,presentation
+358,137,271,d,expediente
+359,138,271,d,presentation
+360,138,271,d,expediente
+361,139,271,d,presentation
+362,139,271,d,expediente
+363,140,271,d,presentation
+364,140,271,d,expediente
+365,141,271,d,presentation
+366,141,271,d,expediente
+367,142,271,d,presentation
+368,142,271,d,expediente
+369,144,271,d,presentation
+370,144,271,d,expediente
+371,145,271,d,presentation
+372,145,271,d,expediente
+373,146,271,Art. 96.2,presentation
+374,146,271,Art. 96.2,expediente
+375,148,270,e,presentation
+376,148,270,e,expediente
+377,149,270,c,presentation
+378,149,270,a,presentation
+379,149,270,a,expediente
+380,149,270,c,expediente
+381,150,270,c,presentation
+382,150,270,a,presentation
+383,150,270,a,expediente
+384,150,270,c,expediente
+385,151,270,c,presentation
+386,151,270,a,presentation
+387,151,270,a,expediente
+388,151,270,c,expediente
+389,152,270,c,presentation
+390,152,270,a,presentation
+391,152,270,a,expediente
+392,152,270,c,expediente
+393,153,270,Art. 96.2,presentation
+394,153,270,Art. 96.2,expediente
+395,154,270,Art. 96.2,presentation
+396,154,270,Art. 96.2,expediente
+397,155,270,Art. 96.2,presentation
+398,155,270,Art. 96.2,expediente
+399,156,270,Art. 96.2,presentation
+400,156,270,Art. 96.2,expediente
+401,157,270,Art. 96.2,presentation
+402,157,270,Art. 96.2,expediente
+403,158,270,Art. 96.2,presentation
+404,158,270,Art. 96.2,expediente
+405,159,270,Art. 96.2,presentation
+406,159,270,Art. 96.2,expediente
+407,160,270,Art. 96.2,presentation
+408,160,270,Art. 96.2,expediente
+409,161,270,Art. 96.2,presentation
+410,161,270,Art. 96.2,expediente
+411,162,270,Art. 96.2,presentation
+412,162,270,Art. 96.2,expediente
+413,163,270,c,presentation
+414,163,270,a,presentation
+415,163,270,a,expediente
+416,163,270,c,expediente
+417,164,270,c,presentation
+418,164,270,a,presentation
+419,164,270,a,expediente
+420,164,270,c,expediente
+421,165,270,c,presentation
+422,165,270,a,presentation
+423,165,270,a,expediente
+424,165,270,c,expediente
+425,166,270,c,presentation
+426,166,270,a,presentation
+427,166,270,a,expediente
+428,166,270,c,expediente
+429,167,270,c,presentation
+430,167,270,a,presentation
+431,167,270,a,expediente
+432,167,270,c,expediente
+433,168,270,d,presentation
+434,168,270,d,expediente
+435,169,270,d,presentation
+436,169,270,d,expediente
+437,170,270,c,presentation
+438,170,270,d,presentation
+439,170,270,c,expediente
+440,170,270,d,expediente
+441,171,270,d,presentation
+442,171,270,d,expediente
+443,172,270,d,presentation
+444,172,270,d,expediente
+445,173,270,d,presentation
+446,173,270,d,expediente
+447,176,270,d,presentation
+448,176,270,e,presentation
+449,176,270,d,expediente
+450,176,270,e,expediente
+451,178,269,c,presentation
+452,178,269,a,presentation
+453,178,269,a,expediente
+454,178,269,c,expediente
+455,179,269,c,presentation
+456,179,269,a,presentation
+457,179,269,a,expediente
+458,179,269,c,expediente
+459,180,269,c,presentation
+460,180,269,a,presentation
+461,180,269,a,expediente
+462,180,269,c,expediente
+463,181,269,c,presentation
+464,181,269,a,presentation
+465,181,269,a,expediente
+466,181,269,c,expediente
+467,182,269,Art. 96.2,presentation
+468,182,269,Art. 96.2,expediente
+469,183,269,Art. 96.2,presentation
+470,183,269,Art. 96.2,expediente
+471,184,269,Art. 96.2,presentation
+472,184,269,Art. 96.2,expediente
+473,185,269,Art. 96.2,presentation
+474,185,269,Art. 96.2,expediente
+475,186,269,Art. 96.2,presentation
+476,186,269,Art. 96.2,expediente
+477,187,269,Art. 96.2,presentation
+478,187,269,Art. 96.2,expediente
+479,188,269,Art. 96.2,presentation
+480,188,269,Art. 96.2,expediente
+481,189,269,Art. 96.2,presentation
+482,189,269,Art. 96.2,expediente
+483,190,269,Art. 96.2,presentation
+484,190,269,Art. 96.2,expediente
+485,191,269,Art. 96.2,presentation
+486,191,269,Art. 96.2,expediente
+487,192,269,c,presentation
+488,192,269,Art. 98,presentation
+489,192,269,Art. 98,expediente
+490,192,269,c,expediente
+491,193,269,Art. 96.2,presentation
+492,193,269,Art. 96.2,expediente
+493,194,269,Art. 96.2,presentation
+494,194,269,Art. 96.2,expediente
+495,195,269,Art. 96.2,presentation
+496,195,269,Art. 96.2,expediente
+497,196,269,c,presentation
+498,196,269,a,presentation
+499,196,269,a,expediente
+500,196,269,c,expediente
+501,197,269,c,presentation
+502,197,269,a,presentation
+503,197,269,a,expediente
+504,197,269,c,expediente
+505,198,269,c,presentation
+506,198,269,a,presentation
+507,198,269,a,expediente
+508,198,269,c,expediente
+509,199,269,c,presentation
+510,199,269,a,presentation
+511,199,269,a,expediente
+512,199,269,c,expediente
+513,200,269,c,presentation
+514,200,269,a,presentation
+515,200,269,a,expediente
+516,200,269,c,expediente
+517,201,269,d,presentation
+518,201,269,d,expediente
+519,202,269,d,presentation
+520,202,269,e,presentation
+521,202,269,d,expediente
+522,202,269,e,expediente
+523,203,269,d,presentation
+524,203,269,d,expediente
+525,204,269,d,presentation
+526,204,269,d,expediente
+527,205,269,d,presentation
+528,205,269,e,presentation
+529,205,269,d,expediente
+530,205,269,e,expediente
+531,206,269,d,presentation
+532,206,269,d,expediente
+533,207,269,d,presentation
+534,207,269,d,expediente
+535,208,269,d,presentation
+536,208,269,d,expediente
+537,209,268,c,presentation
+538,209,268,a,presentation
+539,209,268,e,presentation
+540,209,268,a,expediente
+541,209,268,c,expediente
+542,209,268,e,expediente
+543,211,268,c,presentation
+544,211,268,a,presentation
+545,211,268,a,expediente
+546,211,268,c,expediente
+547,212,268,c,presentation
+548,212,268,a,presentation
+549,212,268,e,presentation
+550,212,268,a,expediente
+551,212,268,c,expediente
+552,212,268,e,expediente
+553,213,268,c,presentation
+554,213,268,a,presentation
+555,213,268,a,expediente
+556,213,268,c,expediente
+557,214,268,c,presentation
+558,214,268,a,presentation
+559,214,268,a,expediente
+560,214,268,c,expediente
+561,215,268,c,presentation
+562,215,268,a,presentation
+563,215,268,a,expediente
+564,215,268,c,expediente
+565,216,268,c,presentation
+566,216,268,a,presentation
+567,216,268,a,expediente
+568,216,268,c,expediente
+569,217,268,c,presentation
+570,217,268,a,presentation
+571,217,268,a,expediente
+572,217,268,c,expediente
+573,218,268,Art. 96.2,presentation
+574,218,268,Art. 96.2,expediente
+575,219,268,Art. 96.2,presentation
+576,219,268,Art. 96.2,expediente
+577,220,268,Art. 96.2,presentation
+578,220,268,Art. 96.2,expediente
+579,221,268,Art. 96.2,presentation
+580,221,268,Art. 96.2,expediente
+581,222,268,Art. 96.2,presentation
+582,222,268,Art. 96.2,expediente
+583,223,268,Art. 96.2,presentation
+584,223,268,Art. 96.2,expediente
+585,224,268,Art. 96.2,presentation
+586,224,268,Art. 96.2,expediente
+587,225,268,Art. 96.2,presentation
+588,225,268,Art. 96.2,expediente
+589,226,268,Art. 96.2,presentation
+590,226,268,Art. 96.2,expediente
+591,227,268,Art. 96.2,presentation
+592,227,268,Art. 96.2,expediente
+593,228,268,Art. 96.2,presentation
+594,228,268,Art. 96.2,expediente
+595,229,268,c,presentation
+596,229,268,a,presentation
+597,229,268,a,expediente
+598,229,268,c,expediente
+599,230,268,c,presentation
+600,230,268,a,presentation
+601,230,268,a,expediente
+602,230,268,c,expediente
+603,232,268,c,presentation
+604,232,268,d,presentation
+605,232,268,c,expediente
+606,232,268,d,expediente
+607,233,268,d,presentation
+608,233,268,d,expediente
+609,234,268,d,presentation
+610,234,268,d,expediente
+611,235,268,d,presentation
+612,235,268,d,expediente
+613,236,268,d,presentation
+614,236,268,d,expediente
+615,237,268,d,presentation
+616,237,268,e,presentation
+617,237,268,d,expediente
+618,237,268,e,expediente
+619,238,268,d,presentation
+620,238,268,d,expediente
+621,239,268,c,presentation
+622,239,268,d,presentation
+623,239,268,c,expediente
+624,239,268,d,expediente
+625,240,268,d,presentation
+626,240,268,d,expediente
+627,241,268,d,presentation
+628,241,268,d,expediente
+629,242,267,c,presentation
+630,242,267,a,presentation
+631,242,267,a,expediente
+632,242,267,c,expediente
+633,243,267,c,presentation
+634,243,267,a,presentation
+635,243,267,a,expediente
+636,243,267,c,expediente
+637,244,267,c,presentation
+638,244,267,a,presentation
+639,244,267,a,expediente
+640,244,267,c,expediente
+641,245,267,c,presentation
+642,245,267,a,presentation
+643,245,267,a,expediente
+644,245,267,c,expediente
+645,246,267,c,presentation
+646,246,267,a,presentation
+647,246,267,a,expediente
+648,246,267,c,expediente
+649,247,267,c,presentation
+650,247,267,a,presentation
+651,247,267,a,expediente
+652,247,267,c,expediente
+653,248,267,c,presentation
+654,248,267,a,presentation
+655,248,267,a,expediente
+656,248,267,c,expediente
+657,249,267,e,presentation
+658,249,267,e,expediente
+659,250,267,Art. 96.2,presentation
+660,250,267,Art. 96.2,expediente
+661,251,267,Art. 96.2,presentation
+662,251,267,Art. 96.2,expediente
+663,252,267,Art. 96.2,presentation
+664,252,267,Art. 96.2,expediente
+665,253,267,Art. 96.2,presentation
+666,253,267,Art. 96.2,expediente
+667,254,267,Art. 96.2,presentation
+668,254,267,Art. 96.2,expediente
+669,255,267,Art. 96.2,presentation
+670,255,267,Art. 96.2,expediente
+671,256,267,Art. 96.2,presentation
+672,256,267,Art. 96.2,expediente
+673,257,267,Art. 96.2,presentation
+674,257,267,Art. 96.2,expediente
+675,258,267,Art. 96.2,presentation
+676,258,267,Art. 96.2,expediente
+677,259,267,Art. 96.2,presentation
+678,259,267,Art. 96.2,expediente
+679,260,267,Art. 96.2,presentation
+680,260,267,Art. 96.2,expediente
+681,261,267,Art. 96.2,presentation
+682,261,267,Art. 96.2,expediente
+683,262,267,Art. 96.2,presentation
+684,262,267,Art. 96.2,expediente
+685,263,267,Art. 96.2,presentation
+686,263,267,Art. 96.2,expediente
+687,264,267,c,presentation
+688,264,267,a,presentation
+689,264,267,a,expediente
+690,264,267,c,expediente
+691,265,267,c,presentation
+692,265,267,a,presentation
+693,265,267,a,expediente
+694,265,267,c,expediente
+695,266,267,c,presentation
+696,266,267,a,presentation
+697,266,267,a,expediente
+698,266,267,c,expediente
+699,267,267,c,presentation
+700,267,267,a,presentation
+701,267,267,a,expediente
+702,267,267,c,expediente
+703,269,267,d,presentation
+704,269,267,d,expediente
+705,270,267,d,presentation
+706,270,267,e,presentation
+707,270,267,d,expediente
+708,270,267,e,expediente
+709,271,267,d,presentation
+710,271,267,e,presentation
+711,271,267,d,expediente
+712,271,267,e,expediente
+713,272,267,d,presentation
+714,272,267,e,presentation
+715,272,267,d,expediente
+716,272,267,e,expediente
+717,273,267,d,presentation
+718,273,267,d,expediente
+719,274,267,d,presentation
+720,274,267,d,expediente
+721,275,267,d,presentation
+722,275,267,d,expediente
+723,277,267,d,presentation
+724,277,267,e,presentation
+725,277,267,d,expediente
+726,277,267,e,expediente
+727,278,266,c,presentation
+728,278,266,a,presentation
+729,278,266,a,expediente
+730,278,266,c,expediente
+731,279,266,c,presentation
+732,279,266,a,presentation
+733,279,266,a,expediente
+734,279,266,c,expediente
+735,280,266,c,presentation
+736,280,266,a,presentation
+737,280,266,a,expediente
+738,280,266,c,expediente
+739,281,266,c,presentation
+740,281,266,a,presentation
+741,281,266,a,expediente
+742,281,266,c,expediente
+743,282,266,c,presentation
+744,282,266,a,presentation
+745,282,266,a,expediente
+746,282,266,c,expediente
+747,283,266,Art. 96.2,presentation
+748,283,266,Art. 96.2,expediente
+749,284,266,Art. 96.2,presentation
+750,284,266,Art. 96.2,expediente
+751,285,266,Art. 96.2,presentation
+752,285,266,Art. 96.2,expediente
+753,286,266,Art. 96.2,presentation
+754,286,266,Art. 96.2,expediente
+755,287,266,Art. 96.2,presentation
+756,287,266,Art. 96.2,expediente
+757,288,266,Art. 96.2,presentation
+758,288,266,Art. 96.2,expediente
+759,289,266,Art. 96.2,presentation
+760,289,266,Art. 96.2,expediente
+761,290,266,Art. 96.2,presentation
+762,290,266,Art. 96.2,expediente
+763,291,266,Art. 96.2,presentation
+764,291,266,Art. 96.2,expediente
+765,292,266,Art. 96.2,presentation
+766,292,266,Art. 96.2,expediente
+767,293,266,Art. 96.2,presentation
+768,293,266,Art. 96.2,expediente
+769,294,266,Art. 96.2,presentation
+770,294,266,Art. 96.2,expediente
+771,295,266,Art. 96.2,presentation
+772,295,266,Art. 96.2,expediente
+773,296,266,Art. 96.2,presentation
+774,296,266,Art. 96.2,expediente
+775,297,266,c,presentation
+776,297,266,a,presentation
+777,297,266,a,expediente
+778,297,266,c,expediente
+779,298,266,d,presentation
+780,298,266,e,presentation
+781,298,266,d,expediente
+782,298,266,e,expediente
+783,299,266,c,presentation
+784,299,266,d,presentation
+785,299,266,c,expediente
+786,299,266,d,expediente
+787,300,266,d,presentation
+788,300,266,d,expediente
+789,301,266,d,presentation
+790,301,266,d,expediente
+791,302,266,d,presentation
+792,302,266,d,expediente
+793,303,266,c,presentation
+794,303,266,d,presentation
+795,303,266,c,expediente
+796,303,266,d,expediente
+797,304,266,d,presentation
+798,304,266,d,expediente
+799,307,266,d,presentation
+800,307,266,d,expediente
+801,308,266,d,presentation
+802,308,266,d,expediente
+803,309,265,e,presentation
+804,309,265,e,expediente
+805,310,265,e,presentation
+806,310,265,e,expediente
+807,311,265,c,presentation
+808,311,265,a,presentation
+809,311,265,a,expediente
+810,311,265,c,expediente
+811,312,265,e,presentation
+812,312,265,e,expediente
+813,313,265,c,presentation
+814,313,265,a,presentation
+815,313,265,a,expediente
+816,313,265,c,expediente
+817,314,265,e,presentation
+818,314,265,e,expediente
+819,315,265,c,presentation
+820,315,265,a,presentation
+821,315,265,a,expediente
+822,315,265,c,expediente
+823,316,265,e,presentation
+824,316,265,e,expediente
+825,317,265,Art. 96.2,presentation
+826,317,265,Art. 96.2,expediente
+827,318,265,Art. 96.2,presentation
+828,318,265,Art. 96.2,expediente
+829,319,265,Art. 96.2,presentation
+830,319,265,Art. 96.2,expediente
+831,320,265,Art. 96.2,presentation
+832,320,265,Art. 96.2,expediente
+833,321,265,Art. 96.2,presentation
+834,321,265,Art. 96.2,expediente
+835,322,265,Art. 96.2,presentation
+836,322,265,Art. 96.2,expediente
+837,323,265,Art. 96.2,presentation
+838,323,265,Art. 96.2,expediente
+839,324,265,Art. 96.2,presentation
+840,324,265,Art. 96.2,expediente
+841,325,265,Art. 96.2,presentation
+842,325,265,Art. 96.2,expediente
+843,326,265,Art. 96.2,presentation
+844,326,265,Art. 96.2,expediente
+845,327,265,Art. 96.2,presentation
+846,327,265,Art. 96.2,expediente
+847,328,265,Art. 96.2,presentation
+848,328,265,Art. 96.2,expediente
+849,329,265,Art. 96.2,presentation
+850,329,265,Art. 96.2,expediente
+851,330,265,Art. 96.2,presentation
+852,330,265,Art. 96.2,expediente
+853,331,265,Art. 96.2,presentation
+854,331,265,Art. 96.2,expediente
+855,332,265,Art. 96.2,presentation
+856,332,265,Art. 96.2,expediente
+857,333,265,Art. 96.2,presentation
+858,333,265,Art. 96.2,expediente
+859,334,265,c,presentation
+860,334,265,a,presentation
+861,334,265,a,expediente
+862,334,265,c,expediente
+863,335,265,c,presentation
+864,335,265,a,presentation
+865,335,265,a,expediente
+866,335,265,c,expediente
+867,336,265,c,presentation
+868,336,265,a,presentation
+869,336,265,a,expediente
+870,336,265,c,expediente
+871,336,265,b,expediente
+872,337,265,d,presentation
+873,337,265,d,expediente
+874,338,265,d,presentation
+875,338,265,e,presentation
+876,338,265,d,expediente
+877,338,265,e,expediente
+878,339,265,d,presentation
+879,339,265,d,expediente
+880,340,265,d,presentation
+881,340,265,e,presentation
+882,340,265,d,expediente
+883,340,265,e,expediente
+884,341,265,d,presentation
+885,341,265,e,presentation
+886,341,265,d,expediente
+887,341,265,e,expediente
+888,342,265,c,presentation
+889,342,265,d,presentation
+890,342,265,c,expediente
+891,342,265,d,expediente
+892,343,265,d,presentation
+893,343,265,e,presentation
+894,343,265,d,expediente
+895,343,265,e,expediente
+896,344,265,d,presentation
+897,344,265,d,expediente
+898,345,265,d,presentation
+899,345,265,d,expediente
+900,346,265,d,presentation
+901,346,265,e,presentation
+902,346,265,d,expediente
+903,346,265,e,expediente
+904,348,265,d,presentation
+905,348,265,d,expediente
+906,349,265,d,presentation
+907,349,265,d,expediente
+908,350,265,d,presentation
+909,350,265,d,expediente
+910,351,265,d,presentation
+911,351,265,e,presentation
+912,351,265,d,expediente
+913,351,265,e,expediente
+914,352,264,c,presentation
+915,352,264,a,presentation
+916,352,264,a,expediente
+917,352,264,c,expediente
+918,353,264,c,presentation
+919,353,264,a,presentation
+920,353,264,a,expediente
+921,353,264,c,expediente
+922,354,264,e,presentation
+923,354,264,e,expediente
+924,355,264,e,presentation
+925,355,264,e,expediente
+926,356,264,e,presentation
+927,356,264,e,expediente
+928,357,264,e,presentation
+929,357,264,e,expediente
+930,358,264,e,presentation
+931,358,264,e,expediente
+932,359,264,c,presentation
+933,359,264,a,presentation
+934,359,264,a,expediente
+935,359,264,c,expediente
+936,360,264,c,presentation
+937,360,264,a,presentation
+938,360,264,a,expediente
+939,360,264,c,expediente
+940,361,264,Art. 96.2,presentation
+941,361,264,Art. 96.2,expediente
+942,362,264,Art. 96.2,presentation
+943,362,264,Art. 96.2,expediente
+944,363,264,Art. 96.2,presentation
+945,363,264,Art. 96.2,expediente
+946,364,264,Art. 96.2,presentation
+947,364,264,Art. 96.2,expediente
+948,365,264,Art. 96.2,presentation
+949,365,264,Art. 96.2,expediente
+950,366,264,Art. 96.2,presentation
+951,366,264,Art. 96.2,expediente
+952,367,264,e,presentation
+953,367,264,e,expediente
+954,368,264,Art. 96.2,presentation
+955,368,264,Art. 96.2,expediente
+956,369,264,c,presentation
+957,369,264,a,presentation
+958,369,264,a,expediente
+959,369,264,c,expediente
+960,370,264,d,presentation
+961,370,264,d,expediente
+962,372,264,d,presentation
+963,372,264,d,expediente
+964,373,264,d,presentation
+965,373,264,d,expediente
+966,374,264,d,presentation
+967,374,264,d,expediente
+968,375,263,c,presentation
+969,375,263,a,presentation
+970,375,263,a,expediente
+971,375,263,c,expediente
+972,376,263,c,presentation
+973,376,263,a,presentation
+974,376,263,a,expediente
+975,376,263,c,expediente
+976,377,263,c,presentation
+977,377,263,a,presentation
+978,377,263,a,expediente
+979,377,263,c,expediente
+980,378,263,Art. 96.2,presentation
+981,378,263,Art. 96.2,expediente
+982,379,263,Art. 96.2,presentation
+983,379,263,Art. 96.2,expediente
+984,380,263,Art. 96.2,presentation
+985,380,263,Art. 96.2,expediente
+986,381,263,Art. 96.2,presentation
+987,381,263,Art. 96.2,expediente
+988,382,263,Art. 96.2,presentation
+989,382,263,Art. 96.2,expediente
+990,383,263,Art. 96.2,presentation
+991,383,263,Art. 96.2,expediente
+992,384,263,Art. 96.2,presentation
+993,384,263,Art. 96.2,expediente
+994,385,263,Art. 96.2,presentation
+995,385,263,Art. 96.2,expediente
+996,386,263,Art. 96.2,presentation
+997,386,263,Art. 96.2,expediente
+998,387,263,c,presentation
+999,387,263,a,presentation
+1000,387,263,a,expediente
+1001,387,263,c,expediente
+1002,388,263,Art. 96.2,presentation
+1003,388,263,Art. 96.2,expediente
+1004,389,263,c,presentation
+1005,389,263,a,presentation
+1006,389,263,a,expediente
+1007,389,263,c,expediente
+1008,390,263,c,presentation
+1009,390,263,a,presentation
+1010,390,263,a,expediente
+1011,390,263,c,expediente
+1012,391,263,c,presentation
+1013,391,263,a,presentation
+1014,391,263,a,expediente
+1015,391,263,c,expediente
+1016,392,263,c,presentation
+1017,392,263,a,presentation
+1018,392,263,a,expediente
+1019,392,263,c,expediente
+1020,393,263,d,presentation
+1021,393,263,e,presentation
+1022,393,263,d,expediente
+1023,393,263,e,expediente
+1024,394,263,d,presentation
+1025,394,263,d,expediente
+1026,395,263,d,presentation
+1027,395,263,d,expediente
+1028,396,263,d,presentation
+1029,396,263,d,expediente
+1030,397,263,d,presentation
+1031,397,263,d,expediente
+1032,398,263,d,presentation
+1033,398,263,e,presentation
+1034,398,263,d,expediente
+1035,398,263,e,expediente
+1036,399,263,d,presentation
+1037,399,263,e,presentation
+1038,399,263,d,expediente
+1039,399,263,e,expediente
+1040,400,263,d,presentation
+1041,400,263,d,expediente
+1042,401,263,d,presentation
+1043,401,263,d,expediente
+1044,403,262,c,presentation
+1045,403,262,a,presentation
+1046,403,262,e,presentation
+1047,403,262,a,expediente
+1048,403,262,c,expediente
+1049,403,262,e,expediente
+1050,404,262,c,presentation
+1051,404,262,a,presentation
+1052,404,262,a,expediente
+1053,404,262,c,expediente
+1054,405,262,c,presentation
+1055,405,262,a,presentation
+1056,405,262,a,expediente
+1057,405,262,c,expediente
+1058,406,262,c,presentation
+1059,406,262,a,presentation
+1060,406,262,a,expediente
+1061,406,262,c,expediente
+1062,407,262,c,presentation
+1063,407,262,a,presentation
+1064,407,262,a,expediente
+1065,407,262,c,expediente
+1066,408,262,c,presentation
+1067,408,262,a,presentation
+1068,408,262,a,expediente
+1069,408,262,c,expediente
+1070,409,262,c,presentation
+1071,409,262,a,presentation
+1072,409,262,a,expediente
+1073,409,262,c,expediente
+1074,410,262,c,presentation
+1075,410,262,a,presentation
+1076,410,262,a,expediente
+1077,410,262,c,expediente
+1078,411,262,Art. 96.2,presentation
+1079,411,262,Art. 96.2,expediente
+1080,412,262,Art. 96.2,presentation
+1081,412,262,Art. 96.2,expediente
+1082,413,262,Art. 96.2,presentation
+1083,413,262,Art. 96.2,expediente
+1084,414,262,Art. 96.2,presentation
+1085,414,262,Art. 96.2,expediente
+1086,415,262,Art. 96.2,presentation
+1087,415,262,Art. 96.2,expediente
+1088,416,262,Art. 96.2,presentation
+1089,416,262,Art. 96.2,expediente
+1090,417,262,Art. 96.2,presentation
+1091,417,262,Art. 96.2,expediente
+1092,418,262,Art. 96.2,presentation
+1093,418,262,Art. 96.2,expediente
+1094,419,262,Art. 96.2,presentation
+1095,419,262,Art. 96.2,expediente
+1096,420,262,Art. 96.2,presentation
+1097,420,262,Art. 96.2,expediente
+1098,421,262,Art. 96.2,presentation
+1099,421,262,Art. 96.2,expediente
+1100,422,262,Art. 96.2,presentation
+1101,422,262,Art. 96.2,expediente
+1102,424,262,Art. 96.2,presentation
+1103,424,262,Art. 96.2,expediente
+1104,425,262,Art. 96.2,presentation
+1105,425,262,Art. 96.2,expediente
+1106,426,262,c,presentation
+1107,426,262,a,presentation
+1108,426,262,a,expediente
+1109,426,262,c,expediente
+1110,427,262,c,presentation
+1111,427,262,a,presentation
+1112,427,262,a,expediente
+1113,427,262,c,expediente
+1114,428,262,c,presentation
+1115,428,262,a,presentation
+1116,428,262,a,expediente
+1117,428,262,c,expediente
+1118,429,262,c,presentation
+1119,429,262,a,presentation
+1120,429,262,a,expediente
+1121,429,262,c,expediente
+1122,430,262,d,presentation
+1123,430,262,e,presentation
+1124,430,262,d,expediente
+1125,430,262,e,expediente
+1126,431,262,d,presentation
+1127,431,262,e,presentation
+1128,431,262,d,expediente
+1129,431,262,e,expediente
+1130,432,262,d,presentation
+1131,432,262,e,presentation
+1132,432,262,d,expediente
+1133,432,262,e,expediente
+1134,433,262,d,presentation
+1135,433,262,d,expediente
+1136,434,262,d,presentation
+1137,434,262,e,presentation
+1138,434,262,d,expediente
+1139,434,262,e,expediente
+1140,435,262,d,presentation
+1141,435,262,d,expediente
+1142,436,262,d,presentation
+1143,436,262,e,presentation
+1144,436,262,d,expediente
+1145,436,262,e,expediente
+1146,437,262,d,presentation
+1147,437,262,d,expediente
+1148,438,262,d,presentation
+1149,438,262,e,presentation
+1150,438,262,d,expediente
+1151,438,262,e,expediente
+1152,440,262,e,presentation
+1153,440,262,e,expediente
+1154,441,262,d,presentation
+1155,441,262,d,expediente
+1156,442,262,d,presentation
+1157,442,262,d,expediente
+1158,443,261,e,presentation
+1159,443,261,e,expediente
+1160,444,261,e,presentation
+1161,444,261,e,expediente
+1162,445,261,c,presentation
+1163,445,261,a,presentation
+1164,445,261,a,expediente
+1165,445,261,c,expediente
+1166,446,261,e,presentation
+1167,446,261,e,expediente
+1168,447,261,c,presentation
+1169,447,261,a,presentation
+1170,447,261,a,expediente
+1171,447,261,c,expediente
+1172,448,261,c,presentation
+1173,448,261,a,presentation
+1174,448,261,a,expediente
+1175,448,261,c,expediente
+1176,449,261,c,presentation
+1177,449,261,a,presentation
+1178,449,261,a,expediente
+1179,449,261,c,expediente
+1180,450,261,c,presentation
+1181,450,261,a,presentation
+1182,450,261,a,expediente
+1183,450,261,c,expediente
+1184,451,261,c,presentation
+1185,451,261,a,presentation
+1186,451,261,a,expediente
+1187,451,261,c,expediente
+1188,452,261,c,presentation
+1189,452,261,a,presentation
+1190,452,261,a,expediente
+1191,452,261,c,expediente
+1192,453,261,c,presentation
+1193,453,261,a,presentation
+1194,453,261,a,expediente
+1195,453,261,c,expediente
+1196,454,261,d,presentation
+1197,454,261,e,presentation
+1198,454,261,d,expediente
+1199,454,261,e,expediente
+1200,455,261,d,presentation
+1201,455,261,e,presentation
+1202,455,261,d,expediente
+1203,455,261,e,expediente
+1204,456,261,d,presentation
+1205,456,261,e,presentation
+1206,456,261,d,expediente
+1207,456,261,e,expediente
+1208,457,261,d,presentation
+1209,457,261,d,expediente
+1210,458,261,c,presentation
+1211,458,261,d,presentation
+1212,458,261,c,expediente
+1213,458,261,d,expediente
+1214,459,261,d,presentation
+1215,459,261,e,presentation
+1216,459,261,d,expediente
+1217,459,261,e,expediente
+1218,460,261,d,presentation
+1219,460,261,e,presentation
+1220,460,261,d,expediente
+1221,460,261,e,expediente
+1222,461,261,d,presentation
+1223,461,261,e,presentation
+1224,461,261,d,expediente
+1225,461,261,e,expediente
+1226,462,261,d,presentation
+1227,462,261,e,presentation
+1228,462,261,d,expediente
+1229,462,261,e,expediente
+1230,463,261,d,presentation
+1231,463,261,e,presentation
+1232,463,261,d,expediente
+1233,463,261,e,expediente
+1234,464,261,d,presentation
+1235,464,261,d,expediente
+1236,465,261,c,presentation
+1237,465,261,d,presentation
+1238,465,261,e,presentation
+1239,465,261,c,expediente
+1240,465,261,d,expediente
+1241,465,261,e,expediente
+1242,466,261,d,presentation
+1243,466,261,e,presentation
+1244,466,261,d,expediente
+1245,466,261,e,expediente
+1246,467,261,d,presentation
+1247,467,261,e,presentation
+1248,467,261,d,expediente
+1249,467,261,e,expediente
+1250,468,261,c,presentation
+1251,468,261,c,expediente
+1252,469,260,c,presentation
+1253,469,260,a,presentation
+1254,469,260,e,presentation
+1255,469,260,a,expediente
+1256,469,260,c,expediente
+1257,469,260,e,expediente
+1258,470,260,c,presentation
+1259,470,260,a,presentation
+1260,470,260,e,presentation
+1261,470,260,a,expediente
+1262,470,260,c,expediente
+1263,470,260,e,expediente
+1264,471,260,c,presentation
+1265,471,260,a,presentation
+1266,471,260,a,expediente
+1267,471,260,c,expediente
+1268,472,260,c,presentation
+1269,472,260,a,presentation
+1270,472,260,a,expediente
+1271,472,260,c,expediente
+1272,473,260,c,presentation
+1273,473,260,a,presentation
+1274,473,260,a,expediente
+1275,473,260,c,expediente
+1276,474,260,c,presentation
+1277,474,260,a,presentation
+1278,474,260,a,expediente
+1279,474,260,c,expediente
+1280,475,260,c,presentation
+1281,475,260,a,presentation
+1282,475,260,a,expediente
+1283,475,260,c,expediente
+1284,476,260,c,presentation
+1285,476,260,a,presentation
+1286,476,260,a,expediente
+1287,476,260,c,expediente
+1288,477,260,e,presentation
+1289,477,260,e,expediente
+1290,478,260,c,presentation
+1291,478,260,a,presentation
+1292,478,260,a,expediente
+1293,478,260,c,expediente
+1294,479,260,e,presentation
+1295,479,260,e,expediente
+1296,480,260,c,presentation
+1297,480,260,a,presentation
+1298,480,260,a,expediente
+1299,480,260,c,expediente
+1300,482,260,c,presentation
+1301,482,260,a,presentation
+1302,482,260,a,expediente
+1303,482,260,c,expediente
+1304,483,260,c,presentation
+1305,483,260,a,presentation
+1306,483,260,a,expediente
+1307,483,260,c,expediente
+1308,484,260,c,presentation
+1309,484,260,a,presentation
+1310,484,260,a,expediente
+1311,484,260,c,expediente
+1312,485,260,c,presentation
+1313,485,260,a,presentation
+1314,485,260,a,expediente
+1315,485,260,c,expediente
+1316,486,260,e,presentation
+1317,486,260,e,expediente
+1318,487,260,e,presentation
+1319,487,260,e,expediente
+1320,488,260,Art. 96.2,presentation
+1321,488,260,Art. 96.2,expediente
+1322,489,260,Art. 96.2,presentation
+1323,489,260,Art. 96.2,expediente
+1324,490,260,Art. 96.2,presentation
+1325,490,260,Art. 96.2,expediente
+1326,491,260,Art. 96.2,presentation
+1327,491,260,Art. 96.2,expediente
+1328,492,260,Art. 96.2,presentation
+1329,492,260,Art. 96.2,expediente
+1330,493,260,Art. 96.2,presentation
+1331,493,260,Art. 96.2,expediente
+1332,494,260,Art. 96.2,presentation
+1333,494,260,Art. 96.2,expediente
+1334,495,260,Art. 96.2,presentation
+1335,495,260,Art. 96.2,expediente
+1336,496,260,Art. 96.2,presentation
+1337,496,260,Art. 96.2,expediente
+1338,497,260,c,presentation
+1339,497,260,a,presentation
+1340,497,260,a,expediente
+1341,497,260,c,expediente
+1342,498,260,c,presentation
+1343,498,260,a,presentation
+1344,498,260,a,expediente
+1345,498,260,c,expediente
+1346,499,260,d,presentation
+1347,499,260,d,expediente
+1348,500,260,d,presentation
+1349,500,260,d,expediente
+1350,501,260,e,presentation
+1351,501,260,e,expediente
+1352,502,260,d,presentation
+1353,502,260,e,presentation
+1354,502,260,d,expediente
+1355,502,260,e,expediente
+1356,503,260,d,presentation
+1357,503,260,e,presentation
+1358,503,260,d,expediente
+1359,503,260,e,expediente
+1360,504,260,d,presentation
+1361,504,260,d,expediente
+1362,505,260,d,presentation
+1363,505,260,d,expediente
+1364,506,260,d,presentation
+1365,506,260,e,presentation
+1366,506,260,d,expediente
+1367,506,260,e,expediente
+1368,507,260,d,presentation
+1369,507,260,d,expediente
+1370,508,260,d,presentation
+1371,508,260,d,expediente
+1372,509,260,d,presentation
+1373,509,260,d,expediente
+1374,510,260,d,presentation
+1375,510,260,d,expediente
+1376,511,260,d,presentation
+1377,511,260,d,expediente
